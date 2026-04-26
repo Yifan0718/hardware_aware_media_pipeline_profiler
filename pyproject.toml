@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hardware-aware-media-pipeline-profiler"
+version = "0.1.0"
+description = "Hardware-aware media pipeline profiling demo for video/image/AI processing workloads."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.23",
+  "opencv-python-headless>=4.8",
+  "psutil>=5.9",
+  "matplotlib>=3.7",
+]
+
+[project.optional-dependencies]
+gui = [
+  "streamlit>=1.30",
+]
+optional = [
+  "onnxruntime",
+  "torch",
+  "pandas",
+  "scikit-image",
+]
+dev = [
+  "pytest>=7.4",
+]
+
+[tool.setuptools.packages.find]
+include = ["media_profiler*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

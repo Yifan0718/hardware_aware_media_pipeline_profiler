@@ -1,0 +1,19 @@
+{
+  "name": "demo",
+  "description": "Full research-demo matrix over synthetic media pain points, processing modes, and simulated precision modes.",
+  "scenarios": ["banding", "tone", "glare", "lowlight", "motion"],
+  "modes": [
+    "identity",
+    "deband",
+    "tone_map",
+    "glare_reduce",
+    "lowlight_enhance",
+    "ai_enhance_numpy"
+  ],
+  "optional_modes": ["ai_enhance_onnx"],
+  "precisions": ["fp32_sim", "fp16_sim", "int8_sim"],
+  "max_frames": null,
+  "quality_sample_stride": 4,
+  "encode_outputs": true
+}
+

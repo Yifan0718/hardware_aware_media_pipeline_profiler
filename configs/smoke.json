@@ -1,0 +1,12 @@
+{
+  "name": "smoke",
+  "description": "Fast verification matrix for CI and laptop smoke tests.",
+  "scenarios": ["banding", "glare"],
+  "modes": ["identity", "deband"],
+  "optional_modes": [],
+  "precisions": ["fp32_sim"],
+  "max_frames": 24,
+  "quality_sample_stride": 3,
+  "encode_outputs": true
+}
+
